@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<html>
+
+<head>
+    <title>Space Invaders</title>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body> 
+    <div class="container">
+        <div>
+            <canvas id="canvas"></canvas>
+        </div> 
+        <div class="container_options" id="options_container">
+            <h1 class="container_options__title">Опции</h1>
+            <input type="number" 
+                placeholder="Здоровье игрока" 
+                class="container_options__option" 
+                id="option_health"
+            >
+            <input type="number" 
+                placeholder="Количество очков для победы" 
+                class="container_options__option" 
+                id="option_score"
+            >
+            <input type="number" 
+                placeholder="Количество врагов" 
+                class="container_options__option" 
+                id="option_enemies"
+            >
+            <input type="number" 
+                placeholder="Время действия бонуса (ms)" 
+                class="container_options__option" 
+                id="option_time_interval"
+            >
+
+            <button type="submit" class="container_options__button" id="submin_button">Установить опции</button>
+
+            <div class="container_options__success hidden"  id="success_message">Параметры заданы!</div>
+            <div class="container_options__error hidden"  id="error_message">Ошибка!</div>
+            <p><font face="Verdana">Управление</a></font></p>
+            <p><font face="Verdana">(&leftarrow; a; d &rightarrow;)английская раскладка</a></font></p>
+            <p><font face="Verdana">(&leftarrow; ф; в &rightarrow;)русская раскладка</a></font></p>
+            <p><font face="Verdana">Пробел - атака</a></font></p>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
